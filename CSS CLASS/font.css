@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 0 200px;
+}
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+section{
+    padding: 40px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.firstbox{
+    background-color: tomato;
+
+}
+
+.secondbox{
+    background-color: lightskyblue;
+}
+
+.thirdbox{
+    background-color: rgb(7, 119, 7);
+}
+
+button{
+    background-color: gray;
+    color:black;
+    border: none;
+    border-radius: 40px;
+    font-size: 18px;
+    padding: 15px;
+    cursor: pointer;
+    width: 180px;
+}
